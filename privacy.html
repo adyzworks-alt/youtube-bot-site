@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — YouTube Bot</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.5rem; }
+    p { margin: 0.75rem 0; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective date:</strong> December 17, 2026</p>
+
+  <p>YouTube Bot is a self-hosted tool operated solely by its owner to publish videos from a personal Telegram channel to the owner's own YouTube channel.</p>
+
+  <h2>Google Data Accessed</h2>
+  <p>When authorized by the account owner via Google OAuth 2.0, the application requests only:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload videos and video metadata (title, description, tags, visibility) to the authorized YouTube channel.</li>
+    <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — to verify the connected YouTube channel ID and check upload status.</li>
+  </ul>
+
+  <h2>How Data Is Stored and Used</h2>
+  <ul>
+    <li>OAuth access and refresh tokens are stored locally on the owner's host machine only.</li>
+    <li>No user data is sold, rented, shared with third parties, or used for advertising.</li>
+    <li>Data is used strictly to perform the owner-initiated video publishing workflow.</li>
+  </ul>
+
+  <h2>Revoking Access</h2>
+  <p>The owner can revoke the application's access at any time from Google Account Permissions (<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>) and delete local token files from the host machine.</p>
+
+  <p><a href="./index.html">Back to Home</a></p>
+</body>
+</html>
